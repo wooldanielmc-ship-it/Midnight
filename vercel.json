@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/midnight_drop_01_v3_final.html"
+    }
+  ]
+}
